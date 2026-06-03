@@ -14,11 +14,21 @@ const notoSans = Noto_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "Canada eTA Online - Elektroniskt resetillstand till Kanada",
-    template: "%s | Canada eTA Online",
+    default: "Canada eTA Online 2026 | Steg-för-steg-ansökningsguide på svenska",
+    template: "%s ‐ Canada eTA Online",
   },
   description:
-    "Ansok om elektroniskt resetillstand (eTA) till Kanada. Snabb handlaggning, CAD $7 avgift, giltigt i 5 ar.",
+    "Komplett guide om Canada eTA 2026 på svenska. Avgift 7 CAD, giltighet upp till 5 år eller tills passet upphör. Beslut vanligtvis inom några minuter, ansökan rekommenderas före avresa.",
+  keywords:
+    "Canada eTA, Canada eTA 2026, Kanada, electronic Travel Authorization, eTA-ansökan, Sverige, avgift 7 CAD",
+  robots: { index: true, follow: true },
+  openGraph: {
+    title: "Canada eTA Online 2026 | Steg-för-steg-ansökningsguide på svenska",
+    description:
+      "Komplett guide om Canada eTA 2026 på svenska. Avgift 7 CAD, giltighet upp till 5 år eller tills passet upphör. Beslut vanligtvis inom några minuter, ansökan rekommenderas före avresa.",
+    locale: "sv_SE",
+    type: "website",
+  },
 };
 
 export default function RootLayout({

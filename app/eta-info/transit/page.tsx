@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import CtaButton from "../../components/CtaButton";
 
 export const metadata: Metadata = {
-  title: "Transit genom Kanada",
+  title: "Transit genom Kanada — behöver du Canada eTA 2026?",
   description:
-    "Information om eTA-krav for transitresor genom Kanada. Svenska medborgare behover en eTA aven for mellanlandningar.",
+    "Krävs Canada eTA vid flygtransit genom Kanada? Regler för byten och situationer som kräver auktorisering.",
 };
 
 export default function Transit() {
